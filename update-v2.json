@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "versionCode": 163,
-  "versionName": "1.0.163",
-  "apkUrl": "https://raw.githubusercontent.com/akha099-sys/alzahid-school-updates/main/releases/alzahid-school-1.0.163.apk",
-  "sha256": "41f970de49c5f6c51ab02bbf93b44ce8a6b52b9233f27b14f72efdbfcc98bd0a",
-  "size": 2713319,
-  "publishedAt": "2026-12-18T19:45:54Z"
+  "versionCode": 164,
+  "versionName": "1",
+  "apkUrl": "https://raw.githubusercontent.com/akha099-sys/alzahid-school-updates/main/releases/alzahid-school-1.apk",
+  "sha256": "ba595dc9130ecc6ef038b032a6a2cf6be7f19fb61c57eb43a490bad1c0abf388",
+  "size": 2717415,
+  "publishedAt": "2026-12-18T20:12:30Z"
 }
